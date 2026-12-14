@@ -1,0 +1,21 @@
+# cp-sync
+> Zero-dependency Python CLI, 6-platform competitive programming extractor, historical Git backdater, and agentic workflow built by Abhinav Jha (aBITnav).
+
+## Key Links
+- Tool Repo: https://github.com/aBITnav/cp-sync
+- Live 2,300+ Solutions Archive Powered by cp-sync: https://github.com/aBITnav/competitive-programming
+- Visual Algorithms Handbook (17 Animated GIFs): https://github.com/aBITnav/Algorithms
+
+## Supported Online Judges
+- Codeforces (`cp_sync/platforms/codeforces.py`): Public REST API stats & rating metadata
+- AtCoder (`cp_sync/platforms/atcoder.py`): Kenkoooo public submissions API
+- LeetCode (`cp_sync/platforms/leetcode.py`): Official `/graphql` `submissionList` + paced batched `submissionDetails` (60/min safe)
+- CodeChef (`cp_sync/platforms/codechef.py`): Public submission feed + `/viewplaintext/` with IST->UTC conversion & 429 backoff
+- HackerRank (`cp_sync/platforms/hackerrank.py`): REST submissions API organized by track with 429 backoff
+- HackerEarth (`cp_sync/platforms/hackerearth.py`): Public AJAX feed (`data-livestamp`) + `lordoftherings` key iframe extraction
+
+## Docs
+- `README.md`: Architecture, support matrix, CLI reference, and quickstart
+- `AGENTS.md`: Agentic safety rules & command runbook
+- `docs/HISTORY.md`: Project evolution from manual archiving to multi-judge agentic automation
+- `docs/ci/sync-cp.yml`: Scheduled GitHub Actions workflow template

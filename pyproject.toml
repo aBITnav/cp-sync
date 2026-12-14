@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cp-sync"
+version = "1.0.0"
+description = "Multi-platform competitive programming extractor, historical Git backdater, dark-mode SVG stats generator, and agentic workflow across 6 online judges."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abhinav Jha", email = "abhinav98jha@gmail.com" }]
+requires-python = ">=3.9"
+keywords = ["competitive-programming", "leetcode", "codeforces", "hackerrank", "hackerearth", "codechef", "atcoder", "git-backdate", "agentic-workflow"]
+dependencies = []
+
+[project.scripts]
+cp-sync = "cp_sync.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/aBITnav/cp-sync"
+Repository = "https://github.com/aBITnav/cp-sync"
+Archive = "https://github.com/aBITnav/competitive-programming"
+
+[tool.setuptools.packages.find]
+include = ["cp_sync*"]

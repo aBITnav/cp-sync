@@ -1,0 +1,53 @@
+name: Weekly Multi-Platform CP Sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * 0"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout submissions archive
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout cp-sync tool
+        uses: actions/checkout@v4
+        with:
+          repository: aBITnav/cp-sync
+          path: .cp-sync-tool
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Configure Git author
+        run: |
+          git config user.name "Abhinav Jha"
+          git config user.email "abhinav98jha@gmail.com"
+
+      - name: Run 6-platform backdated sync + refresh SVG stats
+        env:
+          PYTHONPATH: .cp-sync-tool
+          CP_HANDLE: abitnav
+          HRANK_HANDLE: aBITnav
+          LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
+          LEETCODE_CSRF_TOKEN: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+          HRANK_SESSION: ${{ secrets.HRANK_SESSION }}
+          HE_COOKIE: ${{ secrets.HE_COOKIE }}
+        run: |
+          python3 -m cp_sync.cli --target . --render-svg
+
+      - name: Push backdated commits & refreshed stats
+        run: |
+          git add assets/cp_stats.svg .cp_sync_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh 6-platform CP stats card"
+          fi
+          git push
