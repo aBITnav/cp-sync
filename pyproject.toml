@@ -17,8 +17,8 @@ dependencies = []
 cp-sync = "cp_sync.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/aBITnav/cp-sync"
-Repository = "https://github.com/aBITnav/cp-sync"
+Homepage = "https://github.com/eAbhiSoft/cp-sync"
+Repository = "https://github.com/eAbhiSoft/cp-sync"
 Archive = "https://github.com/aBITnav/competitive-programming"
 
 [tool.setuptools.packages.find]

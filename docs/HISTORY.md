@@ -5,7 +5,7 @@
 ---
 
 ## Phase 1 (2018 – 2020): Manual Copy-Paste & Fragmented Folders
-- Early in college at **IIT (ISM) Dhanbad**, I manually saved C++ templates and standout solutions into standalone folders (such as [`aBITnav/Algorithms`](https://github.com/aBITnav/Algorithms)).
+- Early in college at **IIT (ISM) Dhanbad**, I manually saved C++ templates and standout solutions into standalone folders (such as [`aBITnav/Algorithms`](https://github.com/eAbhiSoft/Algorithms)).
 - **The pain point:** Solving dozens of problems a week across Codeforces rounds, CodeChef Long/Cook-Off/Lunchtime contests, HackerRank tracks, and HackerEarth Circuits made manual copying unsustainable—hundreds of accepted solutions stayed trapped on individual online judge accounts with no unified search or Git history.
 
 ## Phase 2 (2021): First Automation Wave with Harwest (Codeforces & AtCoder)
@@ -22,5 +22,5 @@
 - Every commit stamps **both `GIT_AUTHOR_DATE` and `GIT_COMMITTER_DATE`** to the exact original solve timestamp, backed by resumable `.cp_sync_state.json` checkpointing.
 
 ## Phase 4 (2026): Agentic Workflow & Clean Repo Separation
-- Separated the **reusable engineering tool** ([`aBITnav/cp-sync`](https://github.com/aBITnav/cp-sync)) from the **pure solutions archive** ([`aBITnav/competitive-programming`](https://github.com/aBITnav/competitive-programming)).
+- Separated the **reusable engineering tool** ([`aBITnav/cp-sync`](https://github.com/eAbhiSoft/cp-sync)) from the **pure solutions archive** ([`aBITnav/competitive-programming`](https://github.com/aBITnav/competitive-programming)).
 - Added **`AGENTS.md`**, **`llms.txt`**, `--dry-run`, self-hosted dark-mode SVG stats rendering (`assets/cp_stats.svg`—eliminating flaky third-party Vercel stat card outages), and GitHub Actions automation so both developers and AI coding agents can operate incremental multi-judge backfills safely without ever committing session cookies.
