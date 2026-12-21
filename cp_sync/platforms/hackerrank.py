@@ -1,3 +1,8 @@
+# Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+# Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+# SPDX-License-Identifier: LicenseRef-EASL-1.0
+# https://abitnav.github.io/eAbhiSoft/license.html
+
 """HackerRank REST API extractor organized by track with 429 exponential backoff."""
 import json
 import os

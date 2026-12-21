@@ -1,6 +1,6 @@
 # `cp-sync` — Multi-Platform Competitive Programming Extractor & Agentic Backdater
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://abitnav.github.io/eAbhiSoft/license.html)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](./pyproject.toml)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib%20only)-3fb950)](./pyproject.toml)
 [![Agentic Ready](https://img.shields.io/badge/Agentic-AGENTS.md%20%2B%20llms.txt-bc8cff)](./AGENTS.md)
@@ -110,3 +110,13 @@ Drop [`docs/ci/sync-cp.yml`](./docs/ci/sync-cp.yml) into `.github/workflows/sync
 - Run safe `--dry-run` inspections before writing commits,
 - Resume interrupted multi-hundred-problem backfills from `.cp_sync_state.json`,
 - Keep session cookies out of Git history and preserve original submission dates across PRs.
+
+---
+
+## License & Copyright
+
+[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://abitnav.github.io/eAbhiSoft/license.html)
+
+**Copyright © 2018–2026 [eAbhiSoft](https://abitnav.github.io/eAbhiSoft/) — Founded by [Abhinav Jha (`aBITnav`)](https://github.com/aBITnav)**
+
+This project is an official artifact under the **eAbhiSoft** umbrella, licensed under the **[eAbhiSoft Public License v1.0 (`EASL-1.0`)](LICENSE)** (`LicenseRef-EASL-1.0`) — see [COPYRIGHT.md](COPYRIGHT.md), [NOTICE](NOTICE), and the [Interactive License Portal](https://abitnav.github.io/eAbhiSoft/license.html).
