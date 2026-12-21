@@ -1,3 +1,8 @@
+# Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+# Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+# SPDX-License-Identifier: LicenseRef-EASL-1.0
+# https://abitnav.github.io/eAbhiSoft/license.html
+
 """Unit tests for cp-sync core helpers, parsers, and 6-platform SVG rendering."""
 import unittest
 from cp_sync.core import ext_for_lang, sanitize
