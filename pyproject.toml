@@ -7,7 +7,7 @@ name = "cp-sync"
 version = "1.0.0"
 description = "Multi-platform competitive programming extractor, historical Git backdater, dark-mode SVG stats generator, and agentic workflow across 6 online judges."
 readme = "README.md"
-license = { text = "eAbhiSoft Public License v1.0 (EASL-1.0)" }
+license = { text = "MIT" }
 authors = [{ name = "Abhinav Jha", email = "abhinav98jha@gmail.com" }]
 requires-python = ">=3.9"
 keywords = ["competitive-programming", "leetcode", "codeforces", "hackerrank", "hackerearth", "codechef", "atcoder", "git-backdate", "agentic-workflow"]
