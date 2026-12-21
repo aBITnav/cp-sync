@@ -2,9 +2,9 @@
 > Zero-dependency Python CLI, 6-platform competitive programming extractor, historical Git backdater, and agentic workflow built by Abhinav Jha (aBITnav).
 
 ## Key Links
-- Tool Repo: https://github.com/aBITnav/cp-sync
+- Tool Repo: https://github.com/eAbhiSoft/cp-sync
 - Live 2,300+ Solutions Archive Powered by cp-sync: https://github.com/aBITnav/competitive-programming
-- Visual Algorithms Handbook (17 Animated GIFs): https://github.com/aBITnav/Algorithms
+- Visual Algorithms Handbook (17 Animated GIFs): https://github.com/eAbhiSoft/Algorithms
 
 ## Supported Online Judges
 - Codeforces (`cp_sync/platforms/codeforces.py`): Public REST API stats & rating metadata
